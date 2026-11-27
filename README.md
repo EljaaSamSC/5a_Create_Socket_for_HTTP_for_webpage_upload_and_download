@@ -92,9 +92,12 @@ Index Html
 ~~~
 ## OUTPUT
 
-Server
+##Server
+
 <img width="730" height="285" alt="image" src="https://github.com/user-attachments/assets/bb1ff82a-39b9-499b-93e2-3340f6370071" />
-Client
+
+##Client
+
 <img width="820" height="637" alt="image" src="https://github.com/user-attachments/assets/1ff89716-e35f-43ef-9277-4f92943ebcd2" />
 
 ## Result
